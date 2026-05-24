@@ -1,0 +1,22 @@
+{
+  "name": "cupmanager-api",
+  "version": "1.0.0",
+  "description": "JavaScript SDK to extract match scores and data from CupManager tournaments",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/mock-test.js",
+    "example": "node example.js"
+  },
+  "keywords": [
+    "cupmanager",
+    "sports",
+    "tournament",
+    "scores",
+    "sdk",
+    "football",
+    "handball"
+  ],
+  "author": "Hermes Agent",
+  "license": "MIT"
+}
